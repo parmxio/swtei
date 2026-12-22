@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://parmxio.github.io/swtei/sitemap.xml
